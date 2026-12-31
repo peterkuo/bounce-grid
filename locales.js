@@ -35,7 +35,8 @@ const messages = {
     "checking": "Checking…",
     "latest": "Already up to date.",
     "updated": "Update saved. It will apply next time you open the app.",
-    "updateFailed": "Update failed. Try again when online."
+    "updateFailed": "Update failed. Try again when online.",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -71,7 +72,8 @@ const messages = {
     "checking": "檢查中…",
     "latest": "已是最新版。",
     "updated": "新版已下載，下次開啟時生效。",
-    "updateFailed": "更新失敗，請確認連線後再試。"
+    "updateFailed": "更新失敗，請確認連線後再試。",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -107,7 +109,8 @@ const messages = {
     "checking": "检查中…",
     "latest": "已是最新版。",
     "updated": "新版已下载，下次打开时生效。",
-    "updateFailed": "更新失败，请检查网络后重试。"
+    "updateFailed": "更新失败，请检查网络后重试。",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -143,7 +146,8 @@ const messages = {
     "checking": "確認中…",
     "latest": "最新のバージョンです。",
     "updated": "次回起動時に新しいバージョンが適用されます。",
-    "updateFailed": "更新できませんでした。接続を確認して再試行してください。"
+    "updateFailed": "更新できませんでした。接続を確認して再試行してください。",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -179,7 +183,8 @@ const messages = {
     "checking": "확인 중…",
     "latest": "최신 버전입니다.",
     "updated": "새 버전은 다음에 열 때 적용됩니다.",
-    "updateFailed": "업데이트에 실패했습니다. 연결을 확인하고 다시 시도하세요."
+    "updateFailed": "업데이트에 실패했습니다. 연결을 확인하고 다시 시도하세요.",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -215,7 +220,8 @@ const messages = {
     "checking": "Buscando…",
     "latest": "Ya tienes la última versión.",
     "updated": "La actualización se aplicará la próxima vez que abras la aplicación.",
-    "updateFailed": "No se pudo actualizar. Comprueba la conexión y vuelve a intentarlo."
+    "updateFailed": "No se pudo actualizar. Comprueba la conexión y vuelve a intentarlo.",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -251,7 +257,8 @@ const messages = {
     "checking": "Verificando…",
     "latest": "Você já tem a versão mais recente.",
     "updated": "A nova versão será aplicada na próxima vez que abrir o app.",
-    "updateFailed": "Falha ao atualizar. Confira a conexão e tente novamente."
+    "updateFailed": "Falha ao atualizar. Confira a conexão e tente novamente.",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -287,7 +294,8 @@ const messages = {
     "checking": "Vérification…",
     "latest": "La version est à jour.",
     "updated": "La mise à jour s’appliquera à la prochaine ouverture.",
-    "updateFailed": "Échec de la mise à jour. Vérifiez la connexion et réessayez."
+    "updateFailed": "Échec de la mise à jour. Vérifiez la connexion et réessayez.",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -323,7 +331,8 @@ const messages = {
     "checking": "Suche läuft…",
     "latest": "Die Version ist aktuell.",
     "updated": "Das Update wird beim nächsten Öffnen wirksam.",
-    "updateFailed": "Update fehlgeschlagen. Prüfe die Verbindung und versuche es erneut."
+    "updateFailed": "Update fehlgeschlagen. Prüfe die Verbindung und versuche es erneut.",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -359,7 +368,8 @@ const messages = {
     "checking": "Verifica in corso…",
     "latest": "Hai già la versione più recente.",
     "updated": "L’aggiornamento sarà applicato alla prossima apertura.",
-    "updateFailed": "Aggiornamento non riuscito. Verifica la connessione e riprova."
+    "updateFailed": "Aggiornamento non riuscito. Verifica la connessione e riprova.",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -395,7 +405,8 @@ const messages = {
     "checking": "Проверка…",
     "latest": "У вас последняя версия.",
     "updated": "Новая версия будет доступна при следующем запуске.",
-    "updateFailed": "Не удалось обновить. Проверьте подключение и повторите попытку."
+    "updateFailed": "Не удалось обновить. Проверьте подключение и повторите попытку.",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -431,7 +442,8 @@ const messages = {
     "checking": "Kontrol ediliyor…",
     "latest": "Sürüm güncel.",
     "updated": "Güncelleme bir sonraki açılışta uygulanacak.",
-    "updateFailed": "Güncelleme başarısız. Bağlantıyı kontrol edip tekrar deneyin."
+    "updateFailed": "Güncelleme başarısız. Bağlantıyı kontrol edip tekrar deneyin.",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -467,7 +479,8 @@ const messages = {
     "checking": "جارٍ التحقّق…",
     "latest": "لديك أحدث إصدار.",
     "updated": "سيُطبَّق التحديث عند فتح التطبيق في المرة القادمة.",
-    "updateFailed": "تعذّر التحديث. تحقّق من الاتصال وحاول مجددًا."
+    "updateFailed": "تعذّر التحديث. تحقّق من الاتصال وحاول مجددًا.",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -503,7 +516,8 @@ const messages = {
     "checking": "जाँच जारी है…",
     "latest": "आपके पास नवीनतम संस्करण है।",
     "updated": "अगली बार ऐप खोलने पर नया संस्करण लागू होगा।",
-    "updateFailed": "अपडेट नहीं हुआ। कनेक्शन जाँचकर फिर प्रयास करें।"
+    "updateFailed": "अपडेट नहीं हुआ। कनेक्शन जाँचकर फिर प्रयास करें।",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -539,7 +553,8 @@ const messages = {
     "checking": "যাচাই চলছে…",
     "latest": "আপনার কাছে সর্বশেষ সংস্করণ আছে।",
     "updated": "পরের বার অ্যাপ খুললে নতুন সংস্করণ চালু হবে।",
-    "updateFailed": "আপডেট হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।"
+    "updateFailed": "আপডেট হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -575,7 +590,8 @@ const messages = {
     "checking": "Memeriksa…",
     "latest": "Versi sudah terbaru.",
     "updated": "Pembaruan akan diterapkan saat aplikasi dibuka kembali.",
-    "updateFailed": "Pembaruan gagal. Periksa koneksi dan coba lagi."
+    "updateFailed": "Pembaruan gagal. Periksa koneksi dan coba lagi.",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -611,7 +627,8 @@ const messages = {
     "checking": "Đang kiểm tra…",
     "latest": "Bạn đang dùng phiên bản mới nhất.",
     "updated": "Bản cập nhật sẽ có hiệu lực khi mở ứng dụng lần tới.",
-    "updateFailed": "Không thể cập nhật. Hãy kiểm tra kết nối và thử lại."
+    "updateFailed": "Không thể cập nhật. Hãy kiểm tra kết nối và thử lại.",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -647,7 +664,8 @@ const messages = {
     "checking": "กำลังตรวจสอบ…",
     "latest": "คุณใช้เวอร์ชันล่าสุดแล้ว",
     "updated": "เวอร์ชันใหม่จะมีผลเมื่อเปิดแอปครั้งถัดไป",
-    "updateFailed": "อัปเดตไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+    "updateFailed": "อัปเดตไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
@@ -683,7 +701,8 @@ const gameMessages = {
     "ruleBricks": "Double-framed bricks take 2 hits; cross bricks detonate surrounding 3×3 bricks.",
     "rulePerks": "Catch falling badges: W (Wide Paddle), M (Multi-Ball ×3), and P (Piercing Ball).",
     "targetBeaten": "Target beaten!",
-    "targetMissed": "Below target — try again"
+    "targetMissed": "Below target — try again",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "appTitle": "反彈陣列",
@@ -716,7 +735,8 @@ const gameMessages = {
     "ruleBricks": "雙框裝甲磚需擊中 2 次；十字爆破磚會引爆周圍 3×3 磚塊。",
     "rulePerks": "接住掉落道具：W（加寬擋板）、M（三連分裂球）、P（穿甲球）。",
     "targetBeaten": "成功超越挑戰目標！",
-    "targetMissed": "未達挑戰目標，再試一次"
+    "targetMissed": "未達挑戰目標，再試一次",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "appTitle": "反弹阵列",
@@ -749,7 +769,8 @@ const gameMessages = {
     "ruleBricks": "双框装甲砖需击中 2 次；十字爆破砖会引爆周围 3×3 砖块。",
     "rulePerks": "接住掉落道具：W（加宽挡板）、M（三连分裂球）、P（穿甲球）。",
     "targetBeaten": "已超越挑战目标！",
-    "targetMissed": "未达挑战目标，再试一次"
+    "targetMissed": "未达挑战目标，再试一次",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "appTitle": "バウンスグリッド",
@@ -782,7 +803,8 @@ const gameMessages = {
     "ruleBricks": "二重枠ブロックは2回で破壊、十字ブロックは周囲3×3を連鎖爆破。",
     "rulePerks": "落下アイテム：W（パドル拡大）、M（3球分裂）、P（貫通球）。",
     "targetBeaten": "目標達成！",
-    "targetMissed": "目標未達 — もう一度挑戦"
+    "targetMissed": "目標未達 — もう一度挑戦",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "appTitle": "바운스 그리드",
@@ -815,7 +837,8 @@ const gameMessages = {
     "ruleBricks": "이중 테두리 벽돌은 2회 타격, 십자 벽돌은 주변 3×3을 폭파합니다.",
     "rulePerks": "아이템 획득: W(넓은 패들), M(3구 분열), P(관통 공).",
     "targetBeaten": "목표 달성!",
-    "targetMissed": "목표 미달 — 다시 도전하세요"
+    "targetMissed": "목표 미달 — 다시 도전하세요",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "appTitle": "Bounce Grid",
@@ -848,7 +871,8 @@ const gameMessages = {
     "ruleBricks": "Bloques de doble marco resisten 2 golpes; los de cruz explotan en 3×3.",
     "rulePerks": "Atrapa mejoras: W (Pala ancha), M (Multibola ×3), P (Bola perforante).",
     "targetBeaten": "¡Objetivo superado!",
-    "targetMissed": "Por debajo del objetivo — inténtalo de nuevo"
+    "targetMissed": "Por debajo del objetivo — inténtalo de nuevo",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "appTitle": "Bounce Grid",
@@ -881,7 +905,8 @@ const gameMessages = {
     "ruleBricks": "Blocos duplos levam 2 acertos; blocos em cruz detonam 3×3 ao redor.",
     "rulePerks": "Pegue bônus: W (Barra larga), M (Multibola ×3), P (Bola perfurante).",
     "targetBeaten": "Meta superada!",
-    "targetMissed": "Abaixo da meta — tente novamente"
+    "targetMissed": "Abaixo da meta — tente novamente",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "appTitle": "Bounce Grid",
@@ -914,7 +939,8 @@ const gameMessages = {
     "ruleBricks": "Les briques doublées prennent 2 coups ; les briques croix explosent en 3×3.",
     "rulePerks": "Attrapez les bonus : W (Large), M (Multiballe ×3), P (Perforante).",
     "targetBeaten": "Objectif battu !",
-    "targetMissed": "Sous l’objectif — réessayez"
+    "targetMissed": "Sous l’objectif — réessayez",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "appTitle": "Bounce Grid",
@@ -947,7 +973,8 @@ const gameMessages = {
     "ruleBricks": "Doppelrahmen halten 2 Treffer; Kreuz-Steine sprengen 3×3 Felder.",
     "rulePerks": "Fange Extras: W (Breiter Schläger), M (Multiball ×3), P (Durchschlag).",
     "targetBeaten": "Ziel geschlagen!",
-    "targetMissed": "Unter dem Ziel — nochmal versuchen"
+    "targetMissed": "Unter dem Ziel — nochmal versuchen",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "appTitle": "Bounce Grid",
@@ -980,7 +1007,8 @@ const gameMessages = {
     "ruleBricks": "I mattoni doppi richiedono 2 colpi; quelli a croce esplodono in 3×3.",
     "rulePerks": "Prendi i bonus: W (Barra larga), M (Multisfera ×3), P (Perforante).",
     "targetBeaten": "Obiettivo superato!",
-    "targetMissed": "Sotto l’obiettivo — riprova"
+    "targetMissed": "Sotto l’obiettivo — riprova",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "appTitle": "Bounce Grid",
@@ -1013,7 +1041,8 @@ const gameMessages = {
     "ruleBricks": "Двойные блоки требуют 2 удара; блоки с крестом взрывают область 3×3.",
     "rulePerks": "Ловите бонусы: W (широкая платформа), M (3 мяча), P (пробивной мяч).",
     "targetBeaten": "Цель побита!",
-    "targetMissed": "Ниже цели — попробуйте ещё"
+    "targetMissed": "Ниже цели — попробуйте ещё",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "appTitle": "Bounce Grid",
@@ -1046,7 +1075,8 @@ const gameMessages = {
     "ruleBricks": "Çift çerçeveli tuğlalar 2 vuruş ister; artı tuğlalar 3×3 patlatır.",
     "rulePerks": "Düşen bonusları yakala: W (Geniş), M (3 Top), P (Delici Top).",
     "targetBeaten": "Hedef geçildi!",
-    "targetMissed": "Hedefin altında — tekrar dene"
+    "targetMissed": "Hedefin altında — tekrar dene",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "appTitle": "Bounce Grid",
@@ -1079,7 +1109,8 @@ const gameMessages = {
     "ruleBricks": "القوالب المزدوجة تحتاج ضربتين؛ قوالب الزائد تفجّر محيط 3×3.",
     "rulePerks": "التقط المزايا: W (مضرب عريض)، M (3 كرات)، P (كرة خارقة).",
     "targetBeaten": "تم تجاوز الهدف!",
-    "targetMissed": "أقل من الهدف — حاول مجددًا"
+    "targetMissed": "أقل من الهدف — حاول مجددًا",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "appTitle": "Bounce Grid",
@@ -1112,7 +1143,8 @@ const gameMessages = {
     "ruleBricks": "डबल-फ्रेम ईंटें 2 हिट लेती हैं; क्रॉस ईंटें आसपास 3×3 उड़ाती हैं।",
     "rulePerks": "बोनस पकड़ें: W (चौड़ा पैडल), M (3 गेंदें), P (छेदक गेंद)।",
     "targetBeaten": "लक्ष्य पार हुआ!",
-    "targetMissed": "लक्ष्य से कम — फिर प्रयास करें"
+    "targetMissed": "लक्ष्य से कम — फिर प्रयास करें",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "appTitle": "Bounce Grid",
@@ -1145,7 +1177,8 @@ const gameMessages = {
     "ruleBricks": "ডাবল ইটে ২ বার আঘাত লাগে; ক্রস ইট আশেপাশের 3×3 বিস্ফোরণ ঘটায়।",
     "rulePerks": "বোনাস ধরুন: W (চওড়া প্যাডেল), M (৩ বল), P (ভেদকারী বল)।",
     "targetBeaten": "লক্ষ্য অতিক্রম!",
-    "targetMissed": "লক্ষ্যের নিচে — আবার চেষ্টা করুন"
+    "targetMissed": "লক্ষ্যের নিচে — আবার চেষ্টা করুন",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "appTitle": "Bounce Grid",
@@ -1178,7 +1211,8 @@ const gameMessages = {
     "ruleBricks": "Bata bingkai ganda butuh 2 pukulan; bata silang meledakkan area 3×3.",
     "rulePerks": "Tangkap bonus: W (Pemukul lebar), M (3 Bola), P (Bola tembus).",
     "targetBeaten": "Target terlampaui!",
-    "targetMissed": "Belum mencapai target — coba lagi"
+    "targetMissed": "Belum mencapai target — coba lagi",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "appTitle": "Bounce Grid",
@@ -1211,7 +1245,8 @@ const gameMessages = {
     "ruleBricks": "Gạch khung đôi cần 2 lần chạm; gạch dấu cộng nổ vùng 3×3 xung quanh.",
     "rulePerks": "Hứng vật phẩm: W (Thanh rộng), M (3 Bóng), P (Bóng xuyên phá).",
     "targetBeaten": "Đã vượt mục tiêu!",
-    "targetMissed": "Chưa đạt mục tiêu — thử lại"
+    "targetMissed": "Chưa đạt mục tiêu — thử lại",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "appTitle": "Bounce Grid",
@@ -1244,7 +1279,8 @@ const gameMessages = {
     "ruleBricks": "อิฐขอบคู่ต้องตี 2 ครั้ง อิฐกากบาทจะระเบิดพื้นที่ 3×3 รอบข้าง",
     "rulePerks": "เก็บไอเทม: W (ไม้กว้าง) M (แยก 3 ลูก) P (ลูกทะลุเกราะ)",
     "targetBeaten": "ทำลายเป้าหมายแล้ว!",
-    "targetMissed": "ยังไม่ถึงเป้าหมาย — ลองอีกครั้ง"
+    "targetMissed": "ยังไม่ถึงเป้าหมาย — ลองอีกครั้ง",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
